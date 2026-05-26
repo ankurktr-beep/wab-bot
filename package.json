@@ -1,0 +1,36 @@
+{
+  "name": "whatsapp-clinic-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Multi-tenant WhatsApp appointment booking system for private clinics",
+  "main": "wcb-server.js",
+  "scripts": {
+    "start": "node wcb-server.js",
+    "dev": "node wcb-server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "whatsapp",
+    "appointment",
+    "booking",
+    "clinic",
+    "twilio",
+    "groq",
+    "supabase",
+    "multi-tenant"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "twilio": "^4.10.0",
+    "googleapis": "^118.0.0",
+    "crypto": "^1.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
